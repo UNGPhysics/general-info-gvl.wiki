@@ -18,4 +18,4 @@ Copyright: 2018
 Amanda Cartrette <br>
 Annie Barnaby <br>
 Sabrina Ross <br>
-official bookstore link?
+[Textbook Adoptions Link](https://ungbookstore.com/site_faculty_instructions.asp)
