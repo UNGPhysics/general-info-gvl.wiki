@@ -25,4 +25,10 @@ Location: 218 back room, 2nd bookcase, shelf 4
 
 ## General
 * Tools boxes, office supplies <br>
-Location: 218 front desk
+Location: 218 front desk <br>
+
+* Meter sticks <br>
+Location: 218 station 10 <br>
+
+* Rulers/calipers <br>
+Location 218 drawer cabinet <br>
