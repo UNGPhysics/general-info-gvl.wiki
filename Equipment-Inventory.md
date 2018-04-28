@@ -7,7 +7,10 @@ Location: 228, back room, storage shelf 1 <br>
 
 ## Electronics
 Bunch of Multimeters <br>
-Locations: 228 drawer cabinet, 216 drawer cabinet, spares in 218 backroom storage shelf 2
+Locations: 228 drawer cabinet, 216 drawer cabinet, spares in 218 backroom storage shelf 2 <br>
+
+Various Batteries <br>
+Location: 218 front desk drawer
 
 ## Optics
 10ish Pasco Optics kits <br>
