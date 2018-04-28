@@ -5,6 +5,10 @@ In progress...
 Location: 228, back room, storage shelf 1 <br>
 [Manual](https://www.pasco.com/file_downloads/Downloads_Manuals/Mini-Launcher-Manual-ME-6825A.pdf)
 
+## Electronics
+Bunch of Multimeters <br>
+Locations: 228 drawer cabinet, 216 drawer cabinet, spares in 218 backroom storage shelf 2
+
 ## Optics
 10ish Pasco Optics kits <br>
 Location: 228, on top of each lab station cabinet <br>
