@@ -19,3 +19,7 @@ Location: 228, on top of each lab station cabinet <br>
 
 Helium Neon Lasers <br>
 Location: 218 back room, 2nd bookcase, shelf 4
+
+## General
+Tools boxes, office supplies <br>
+Location: 218 front desk
